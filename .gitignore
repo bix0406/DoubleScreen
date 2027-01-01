@@ -1,0 +1,44 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio: per-user state and caches
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VisualStudio.opendb
+*.VC.db
+ipch/
+
+# Build logs, profiler and test results
+*.log
+*.binlog
+*.psess
+*.vsp
+*.vspx
+[Tt]est[Rr]esult*/
+*.coverage
+
+# NuGet
+packages/
+*.nupkg
+
+# ReSharper, Rider, VS Code, Claude Code personal settings
+_ReSharper*/
+*.DotSettings.user
+.idea/
+.vscode/
+.claude/settings.local.json
+
+# Signing keys: never commit these
+*.pfx
+*.snk
+
+# Windows and editor leftovers
+Thumbs.db
+Desktop.ini
+*.bak
+*.tmp
+*~
